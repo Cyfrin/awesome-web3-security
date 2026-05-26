@@ -14,6 +14,7 @@ List links and description
   * [OS](#os)
   * [Fuzzers](#fuzzers)
   * [Other tools](#others)
+* **[Workflow-Native AI Security](#workflow-native-ai-security)**
 * **[BugBounty](#bugbounty)**
 * **[CTF](#ctf)**
 * **[Playgrounds](#playgrounds)**
@@ -60,6 +61,9 @@ List links and description
 * [ETH-Toolbox](https://eth-toolbox.com/) - EthToolbox v1.1 is a set of useful tools for Ethereum developers.
 * [dethcode](https://github.com/dethcrypto/dethcode) - View source of deployed Ethereum smart contracts in VS Code
 * [GetBlock](https://getblock.io/) - a Blockchain-as-a-Service (BaaS) platform that provides a fast and easy API connection to RPC full nodes for 50+ blockchains.
+## <a name="workflow-native-ai-security"> Workflow-Native AI Security
+* [Cygent](https://cygent.io) - An AI security engineer (powered by Cyfrin's CARA model) that lives in your team's Slack, GitHub, Google Meet, and IDE. Runs continuous audits, opens remediation PRs (without bypassing branch protection), reviews every PR inline, and runs a red-team / blue-team sandbox (Battle Mode) to prove findings are exploitable before shipping a verified fix. Enterprise Beta — [request access](https://cyfrin.typeform.com/to/lQXkqegu). Docs: [docs.cygent.io](https://docs.cygent.io).
+
 ## <a name="bugbounty"> BugBounty
 * [Hacken Proof](https://hackenproof.com/) - Expert web3 bug bounty and crowdsourced audit platform
 * [Immunefi](https://immunefi.com/) - Web3's bug bounty platform
